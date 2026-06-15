@@ -70,5 +70,12 @@ Join **Zenin Fall** — [discord.gg/RkWsVNF22D](https://discord.gg/RkWsVNF22D)
 Support the project — [patreon.com/cw/SkidThegod](https://www.patreon.com/cw/SkidThegod)
 
 ---
+## ABOUT ME / personal
+Im skid a person what works for help everyone this starst like a way to make my work more easier,and ended with a mission to help everyone in the exact work i do,i rlly do this for fun so i hope you dont encounter so many bugs :)
+likes(nobody cares):
+- anime like evangelion elfan lied jjk,frieren,chainsaw man, re:zero and very much animes
+- programming (isnt obvious?)
+- play videogames omg so orignal
+- and if you enter here from ig,hey wsp write me in dm!!
 
 *Built and maintained by Skid.*
